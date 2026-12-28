@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 22nd Birthday, Yustia Shindy Irnanda ♡</title>
+  <meta
+    name="description"
+    content="Ucapan selamat ulang tahun ke-22 untuk My Love, Yustia Shindy Irnanda (29 Desember 2004). Dengan penuh cinta, From Mas Ayii."
+  />
+  <meta property="og:title" content="Happy 22nd Birthday, Yustia Shindy Irnanda ♡" />
+  <meta
+    property="og:description"
+    content="22 tahun, 22 momen, dan jutaan doa baik untukmu — From Mas Ayii."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#6b2737" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="locked">
+  <!-- Ambient Floating Petals & Confetti Canvas -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <div id="petals-layer" aria-hidden="true"></div>
+
+  <!-- Background Audio (taruh file lagumu di ./music/backsound.mp3) -->
+  <audio id="bg-music" loop preload="auto" playsinline>
+    <source src="./music/backsound.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- =========================================================
+       1. OPENING / COVER SCREEN (AUDIO GATE)
+       ========================================================= -->
+  <div id="opening-cover" class="cover" role="dialog" aria-modal="true" aria-label="Pembuka Ucapan Ulang Tahun">
+    <div class="cover-glow cover-glow--1" aria-hidden="true"></div>
+    <div class="cover-glow cover-glow--2" aria-hidden="true"></div>
+
+    <div class="cover-card">
+      <div class="cover-photo-wrap">
+        <img
+          src="./image/WhatsApp%20Image%202026-12-28%20at%2021.25.55.jpeg"
+          alt="Yustia Shindy Irnanda tersenyum di bawah cahaya sore"
+          class="cover-photo"
+        />
+        <span class="cover-badge-age" aria-hidden="true">22</span>
+      </div>
+
+      <p class="cover-kicker">29 Desember 2004 &mdash; 29 Desember 2026</p>
+      <p class="cover-script">Untuk My Love,</p>
+      <h1 class="cover-name">Yustia Shindy Irnanda</h1>
+      <p class="cover-subtitle">
+        Ada sedikit hadiah kecil, 22 kenangan manis, dan doa paling tulus yang aku siapkan khusus untuk hari bahagiamu.
+      </p>
+
+      <button id="open-btn" class="btn btn--primary btn--glow" type="button">
+        <span class="btn-icon" aria-hidden="true">&#10022;</span>
+        Buka Ucapan &amp; Putar Musik
+      </button>
+
+      <p class="cover-from">From Mas Ayii &hearts;</p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MAIN WEBSITE CONTENT
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#hero" class="nav-brand">Shindy <span class="nav-heart">&hearts;</span> 22</a>
+      <div class="nav-links">
+        <a href="#waktu">Waktu</a>
+        <a href="#surat">Surat</a>
+        <a href="#galeri">22 Momen</a>
+        <a href="#kue">Make a Wish</a>
+        <a href="#harapan">22 Harapan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =======================================================
+         2. HERO SECTION
+         ======================================================= -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            29 Desember 2026 &middot; Edisi Spesial ke-22
+          </div>
+          <h1 class="hero-title">
+            <span class="hero-title-script">Happy 22nd Birthday,</span>
+            Yustia Shindy<br />Irnanda
+          </h1>
+          <p class="hero-lead">
+            Terima kasih sudah lahir ke dunia pada <strong>29 Desember 2004</strong>, tumbuh menjadi perempuan sehebat, sehangat, dan semanis ini. Di usia baru yang ke-22, semoga langkahmu selalu dimudahkan, hatimu selalu dilapangkan, dan senyummu tak pernah kehilangan alasannya.
+          </p>
+          <div class="hero-actions">
+            <a href="#surat" class="btn btn--primary">Baca Surat Untukmu</a>
+            <a href="#galeri" class="btn btn--ghost">Lihat 22 Momen</a>
+          </div>
+          <p class="hero-signature">With all my love, <span>From Mas Ayii</span></p>
+        </div>
+
+        <div class="hero-visual reveal reveal--delay">
+          <div class="hero-frame-main">
+            <img
+              src="./image/WhatsApp%20Image%202026-12-28%20at%2021.32.46.jpeg"
+              alt="Yustia Shindy Irnanda dan Mas Ayii"
+              class="hero-img hero-img--main"
+            />
+          </div>
+          <figure class="hero-polaroid">
+            <img
+              src="./image/WhatsApp%20Image%202026-12-28%20at%2021.44.19.jpeg"
+              alt="Senyum bahagia kita berdua"
+              class="hero-img hero-img--mini"
+            />
+            <figcaption>selalu jadi favoritku &hearts;</figcaption>
+          </figure>
+          <div class="hero-stamp" aria-hidden="true">
+            <span class="hero-stamp-num">22</span>
+            <span class="hero-stamp-txt">TAHUN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         3. LIVE AGE COUNTER & COUNTDOWN 29 DESEMBER 2026
+         ======================================================= -->
+    <section id="waktu" class="section section--tinted">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Sejak 29 Desember 2004</p>
+          <h2 class="section-title">Perjalanan Indahmu Hingga Detik Ini</h2>
+          <p class="section-desc" id="birthday-status-text">
+            Menghitung setiap momen berharga sejak hari pertamamu melihat dunia.
+          </p>
+        </div>
+
+        <!-- Countdown banner (otomatis berubah ke ucapan saat 29 Des 2026 00:00 WIB) -->
+        <div id="countdown-panel" class="countdown-card reveal" aria-live="polite">
+          <div class="countdown-label" id="countdown-label">Menuju detik pergantian ke usia 22 tahun</div>
+          <div class="countdown-grid" id="countdown-grid">
+            <div class="countdown-unit">
+              <span id="cd-hours">00</span>
+              <small>Jam</small>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span id="cd-minutes">00</span>
+              <small>Menit</small>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span id="cd-seconds">00</span>
+              <small>Detik</small>
+            </div>
+          </div>
+          <div id="countdown-celebration" class="countdown-celebration hidden">
+            <span class="celebration-pill">&#10024; 29 Desember 2026 telah tiba! Selamat ulang tahun ke-22, sayang! &#10024;</span>
+          </div>
+        </div>
+
+        <!-- Live Age Counter -->
+        <div class="age-grid reveal">
+          <div class="age-card">
+            <span class="age-num" id="age-years">22</span>
+            <span class="age-label">Tahun</span>
+          </div>
+          <div class="age-card">
+            <span class="age-num" id="age-days">0</span>
+            <span class="age-label">Total Hari</span>
+          </div>
+          <div class="age-card">
+            <span class="age-num" id="age-hours">0</span>
+            <span class="age-label">Jam</span>
+          </div>
+          <div class="age-card">
+            <span class="age-num" id="age-minutes">0</span>
+            <span class="age-label">Menit</span>
+          </div>
+          <div class="age-card">
+            <span class="age-num" id="age-seconds">0</span>
+            <span class="age-label">Detik</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         4. LOVE LETTER SECTION
+         ======================================================= -->
+    <section id="surat" class="section">
+      <div class="container container--narrow">
+        <div class="letter-envelope reveal">
+          <div class="letter-wax" aria-hidden="true">&hearts;</div>
+          <div class="letter-paper">
+            <p class="letter-date">29 Desember 2026</p>
+            <p class="letter-salutation">Untuk Yustia Shindy Irnanda, sayangku,</p>
+
+            <!-- Teks surat ini bisa kamu edit dengan mudah di index.html atau lewat script.js -->
+            <div class="letter-body" id="letter-body">
+              <p>
+                Selamat ulang tahun yang ke-22, My Love. Rasanya hangat sekali bisa merayakan hari spesialmu ini dan ikut menjadi saksi bagaimana kamu terus bertumbuh menjadi pribadi yang begitu tulus, kuat, dan menyenangkan.
+              </p>
+              <p>
+                Aku mungkin tidak selalu pandai merangkai kata yang sempurna, tapi aku ingin kamu tahu satu hal yang pasti: kehadiranmu selalu membawa tenang dan warna baru di hari-hariku. Dari momen-momen kecil seperti makan bareng, bercanda receh, sampai menemani hari-hari sibukmu&mdash;semuanya selalu punya tempat paling hangat di hatiku.
+              </p>
+              <p>
+                Di usia 22 tahun ini, semoga Allah selalu menjaga kesehatanmu, melancarkan setiap rencana, kuliah, dan mimpimu, serta mendekatkanmu pada segala hal baik yang sedang kamu perjuangkan. Kalau suatu saat hari terasa berat, jangan lupa kamu tidak harus selalu kuat sendirian&mdash;masih ada Mas Ayii yang selalu siap jadi tempatmu bercerita dan pulang.
+              </p>
+              <p>
+                Tetaplah jadi Shindy yang apa adanya, dengan tawa yang menular dan hati yang lembut. Semoga di tahun-tahun berikutnya, aku masih boleh ada di sampingmu untuk merayakan ulang tahunmu yang ke-23, ke-24, dan seterusnya.
+              </p>
+            </div>
+
+            <div class="letter-closing">
+              <p>With all my love,</p>
+              <p class="letter-sign">From Mas Ayii &hearts;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         5. GALLERY: 22 MOMEN UNTUK USIA KE-22
+         ======================================================= -->
+    <section id="galeri" class="section section--tinted">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">22 Foto &middot; 22 Cerita</p>
+          <h2 class="section-title">22 Momen untuk Usia ke-22</h2>
+          <p class="section-desc">
+            Klik foto mana saja untuk melihat lebih dekat dan membaca catatan kecil di baliknya.
+          </p>
+        </div>
+
+        <div id="gallery-grid" class="gallery-masonry" aria-label="Galeri 22 momen ulang tahun">
+          <!-- Dirender otomatis oleh script.js dari seluruh 22 file di folder ./image/ -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         6. INTERACTIVE BIRTHDAY CAKE & TIUP LILIN
+         ======================================================= -->
+    <section id="kue" class="section">
+      <div class="container container--narrow">
+        <div class="section-head reveal">
+          <p class="section-kicker">Make a Wish</p>
+          <h2 class="section-title">Saatnya Tiup Lilin ke-22</h2>
+          <p class="section-desc">
+            Tutup matamu sebentar, ucapkan doa terbaik di dalam hati, lalu tekan tombol di bawah untuk meniup lilinnya.
+          </p>
+        </div>
+
+        <div class="cake-stage reveal">
+          <div class="cake-wrapper" id="cake-wrapper" role="button" tabindex="0" aria-label="Kue ulang tahun ke-22, klik untuk meniup lilin">
+            <!-- Lilin angka 22 -->
+            <div class="candles">
+              <div class="candle">
+                <div class="flame" id="flame-1">
+                  <span class="flame-inner"></span>
+                </div>
+                <span class="smoke" id="smoke-1"></span>
+                <div class="wick"></div>
+                <div class="candle-body"><span>2</span></div>
+              </div>
+              <div class="candle">
+                <div class="flame" id="flame-2">
+                  <span class="flame-inner"></span>
+                </div>
+                <span class="smoke" id="smoke-2"></span>
+                <div class="wick"></div>
+                <div class="candle-body"><span>2</span></div>
+              </div>
+            </div>
+
+            <!-- Layer Kue -->
+            <div class="cake-top-frosting">
+              <span class="drip drip--1"></span>
+              <span class="drip drip--2"></span>
+              <span class="drip drip--3"></span>
+              <span class="drip drip--4"></span>
+              <span class="drip drip--5"></span>
+            </div>
+            <div class="cake-tier cake-tier--top">
+              <div class="cake-berry-row" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="cake-tier cake-tier--bottom">
+              <p class="cake-inscription">Shindy &middot; 22</p>
+            </div>
+            <div class="cake-plate"></div>
+          </div>
+
+          <div class="cake-controls">
+            <button id="blow-btn" class="btn btn--primary btn--glow" type="button">
+              &#10024; Make a Wish &amp; Tiup Lilin
+            </button>
+            <button id="relight-btn" class="btn btn--ghost hidden" type="button">
+              Nyalakan Lilin Lagi
+            </button>
+          </div>
+
+          <!-- Kartu pesan rahasia setelah lilin ditiup -->
+          <div id="wish-reveal" class="wish-card hidden" aria-live="polite">
+            <p class="wish-card-kicker">Yeay! Lilinnya sudah padam &hearts;</p>
+            <h3 class="wish-card-title">Semoga semua doamu di usia ke-22 dikabulkan satu per satu.</h3>
+            <p class="wish-card-text">
+              Dan satu doa kecil dari Mas Ayii: semoga kamu selalu sehat, selalu bahagia, selalu dikelilingi orang-orang yang tulus menyayangimu, dan semoga kita tetap berjalan beriringan sejauh mungkin. <em>I love you endlessly, Yustia Shindy Irnanda.</em>
+            </p>
+            <p class="wish-card-sign">&mdash; From Mas Ayii</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         7. 22 HARAPAN & HAL YANG AKU SYUKURI (FLIP CARDS)
+         ======================================================= -->
+    <section id="harapan" class="section section--tinted">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">22 Kartu Kecil</p>
+          <h2 class="section-title">22 Doa &amp; Hal yang Aku Syukuri Darimu</h2>
+          <p class="section-desc">
+            Sentuh atau klik setiap kartu untuk membuka pesan di baliknya.
+          </p>
+          <button id="toggle-all-cards" class="btn btn--ghost btn--sm" type="button">
+            Buka Semua Kartu
+          </button>
+        </div>
+
+        <div id="wishes-grid" class="wishes-grid">
+          <!-- Dirender otomatis oleh script.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       8. FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-script">Happy 22nd Birthday</p>
+      <p class="footer-name">Yustia Shindy Irnanda</p>
+      <p class="footer-date">29 Desember 2004 &mdash; Forever &hearts;</p>
+      <p class="footer-from">Dibuat dengan penuh cinta, <strong>From Mas Ayii</strong></p>
+      <a href="#hero" class="btn btn--light btn--sm footer-top-btn">Kembali ke Atas &uarr;</a>
+      <p class="footer-credit">
+        Music: &ldquo;Heartwarming&rdquo; by Kevin MacLeod (incompetech.com) &middot; Licensed under
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       LIGHTBOX MODAL FOR 22 PHOTOS
+       ========================================================= -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Tampilan foto penuh">
+    <button id="lb-close" class="lb-btn lb-btn--close" type="button" aria-label="Tutup">&times;</button>
+    <button id="lb-prev" class="lb-btn lb-btn--prev" type="button" aria-label="Foto sebelumnya">&#8249;</button>
+    <button id="lb-next" class="lb-btn lb-btn--next" type="button" aria-label="Foto berikutnya">&#8250;</button>
+
+    <figure class="lb-figure">
+      <img id="lb-img" src="" alt="" class="lb-img" />
+      <figcaption class="lb-caption-wrap">
+        <span id="lb-counter" class="lb-counter">1 / 22</span>
+        <p id="lb-caption" class="lb-caption"></p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- =========================================================
+       FLOATING MUSIC PLAYER
+       ========================================================= -->
+  <button
+    id="music-toggle"
+    class="music-fab"
+    type="button"
+    aria-label="Putar atau jeda musik latar"
+    aria-pressed="false"
+  >
+    <span class="music-disc" aria-hidden="true">
+      <span class="music-disc-center"></span>
+    </span>
+    <span class="music-meta">
+      <span class="music-title" id="music-title">Backsound</span>
+      <span class="music-status" id="music-status">Tap untuk putar</span>
+    </span>
+    <span class="music-bars" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </span>
+  </button>
+
+  <script src="./script.js"></script>
+</body>
+</html>
