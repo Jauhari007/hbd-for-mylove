@@ -36,6 +36,7 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -48,7 +49,7 @@ body {
     radial-gradient(circle at 90% 30%, rgba(230, 209, 174, 0.30), transparent 40%),
     radial-gradient(circle at 50% 90%, rgba(242, 213, 220, 0.32), transparent 45%);
   line-height: 1.7;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body.locked {
@@ -255,7 +256,10 @@ button {
   z-index: 1000;
   display: grid;
   place-items: center;
-  padding: 1.5rem;
+  padding: max(1.25rem, env(safe-area-inset-top)) 1.25rem max(1.25rem, env(safe-area-inset-bottom));
+  min-height: 100dvh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   background:
     radial-gradient(circle at 20% 20%, rgba(242, 213, 220, 0.72), transparent 45%),
     radial-gradient(circle at 80% 80%, rgba(200, 162, 107, 0.35), transparent 48%),
@@ -825,10 +829,15 @@ button {
 .gallery-masonry {
   columns: 4 230px;
   column-gap: 1.35rem;
+  padding-inline: 4px;
 }
 
 .polaroid-card {
   break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+  page-break-inside: avoid;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
   margin: 0 0 1.45rem;
   padding: 10px 10px 16px;
   background: var(--white);
@@ -910,7 +919,8 @@ button {
 
 .cake-wrapper {
   position: relative;
-  width: 240px;
+  width: 244px;
+  max-width: 100%;
   padding-top: 68px;
   margin-bottom: 1.8rem;
   cursor: pointer;
@@ -1090,6 +1100,7 @@ button {
 
 .cake-plate {
   width: 244px;
+  max-width: 100%;
   height: 14px;
   margin: -2px auto 0;
   border-radius: 50%;
@@ -1376,8 +1387,8 @@ button {
    ========================================================================= */
 .music-fab {
   position: fixed;
-  right: 1.15rem;
-  bottom: 1.15rem;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
   z-index: 950;
   display: inline-flex;
   align-items: center;
@@ -1546,9 +1557,75 @@ button {
     width: min(100% - 1.5rem, 1140px);
   }
 
+  .cover-card {
+    padding: 1.6rem 1.25rem 1.5rem;
+    border-radius: 26px;
+  }
+
+  .cover-photo-wrap {
+    width: min(250px, 86%);
+    margin-bottom: 1.1rem;
+  }
+
+  .cover-subtitle {
+    font-size: 0.88rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .nav {
+    width: min(100% - 1.25rem, 1140px);
+    gap: 0.75rem;
+  }
+
+  .nav-brand {
+    font-size: 1.1rem;
+  }
+
   .nav-links {
     gap: 0.85rem;
     font-size: 0.78rem;
+  }
+
+  .hero-polaroid {
+    left: 2px;
+    width: 124px;
+    padding: 7px 7px 22px;
+  }
+
+  .hero-stamp {
+    width: 66px;
+    height: 66px;
+    right: 2px;
+    top: 4%;
+  }
+
+  .hero-stamp-num {
+    font-size: 1.55rem;
+  }
+
+  .countdown-card {
+    padding: 1.25rem 1rem;
+  }
+
+  .countdown-grid {
+    gap: 0.35rem;
+  }
+
+  .countdown-unit {
+    min-width: 54px;
+  }
+
+  .countdown-sep {
+    font-size: 1.6rem;
+    transform: translateY(-8px);
+  }
+
+  .age-grid {
+    gap: 0.65rem;
+  }
+
+  .age-card {
+    padding: 1.1rem 0.55rem;
   }
 
   .gallery-masonry {
@@ -1571,7 +1648,20 @@ button {
   }
 
   .flip-card {
-    height: 152px;
+    height: 176px;
+  }
+
+  .flip-face {
+    padding: 0.9rem 0.72rem;
+  }
+
+  .flip-face--back {
+    font-size: 0.79rem;
+    line-height: 1.42;
+  }
+
+  .footer {
+    padding-bottom: max(6.2rem, calc(5rem + env(safe-area-inset-bottom)));
   }
 
   .lb-btn {
@@ -1584,9 +1674,35 @@ button {
   .lb-btn--next { right: 0.5rem; }
 
   .music-fab {
-    right: 0.8rem;
-    bottom: 0.8rem;
+    right: max(0.75rem, env(safe-area-inset-right));
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
     padding: 0.48rem 0.8rem 0.48rem 0.5rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .gallery-masonry {
+    columns: 2 125px;
+    column-gap: 0.65rem;
+  }
+
+  .flip-card {
+    height: 188px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-height: 680px) {
+  .cover-card {
+    padding: 1.3rem 1.2rem 1.25rem;
+  }
+
+  .cover-photo-wrap {
+    width: min(210px, 75%);
+    margin-bottom: 0.85rem;
   }
 }
 
